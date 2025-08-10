@@ -58,7 +58,36 @@ hashcat kerberoastables.txt /usr/share/wordlists/rockyou.txt -m 13100
 
 <img width="1260" height="170" alt="1" src="https://github.com/user-attachments/assets/53969e74-0c6c-47d3-843d-df91b19fea94" />
 
-11. Теперь я могу войти под пользователем file_svc зная его пароль
+11. Теперь я могу посмотреть шары пользователя file_svc зная его пароль
+
+<img width="1406" height="247" alt="1" src="https://github.com/user-attachments/assets/af946a4b-295d-4c4a-be29-f598e98af9ce" />
+
+12. Вижу доступную для чтения папку backup, захожу и пытаюсь посмотреть ее содержимое 
+
+smbclient //dc01.soupedecode.local/backup -U 'SOUPEDECODE\file_svc%Password123!!'
+
+
+<img width="1054" height="223" alt="1" src="https://github.com/user-attachments/assets/c579dfbd-71dd-41b1-91a4-11e780b36624" />
+
+13. Нахожу файл backup_extract.txt, скачиваю его себе на машину и читаю содержимое
+
+<img width="819" height="206" alt="1" src="https://github.com/user-attachments/assets/3305642a-bc9c-45b6-9b0a-d9edb3d7bd71" />
+
+14. Становится понятно что файл содержит имена пользователей с хэшами паролей
+15. С этого файла надо получить имена пользователей и хэши, имена содержатся в первой колонке, а хэши в 4, поэтому создаю 2 файла, один с именами пользователей, второй с хэшами, для это использую команды 
+
+cat backup_extract.txt | cut -d ':' -f 1 > backup_extract_users.txt
+cat backup_extract.txt | cut -d ':' -f 4 > backup_extract_hashes.txt
+
+<img width="646" height="104" alt="1" src="https://github.com/user-attachments/assets/7a33eb3d-d944-45b5-9e9e-a75f17e56ecf" />
+
+
+16. Теперь использую пары логин и хэш обнаруживаю, что одна учетная запись FileServer действительна
+
+<img width="1362" height="222" alt="1" src="https://github.com/user-attachments/assets/dd381bea-b701-4a1c-b269-d2508afd9858" />
+
+17. Так же у этой учетной записи есть флаг  (Pwn3d!), что позволяет сделать вывод, что данная учетная запись имеет привелегии  рута 
+
 
 
 
