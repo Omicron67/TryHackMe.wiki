@@ -87,6 +87,10 @@ cat backup_extract.txt | cut -d ':' -f 4 > backup_extract_hashes.txt
 <img width="1362" height="222" alt="1" src="https://github.com/user-attachments/assets/dd381bea-b701-4a1c-b269-d2508afd9858" />
 
 17. Так же у этой учетной записи есть флаг  (Pwn3d!), что позволяет сделать вывод, что данная учетная запись имеет привелегии  рута 
+18. С помощью команды evil-winrm -u 'FileServer$' -H 'e41da7e79a4c76dbd9cf79d1cb325559' -i SOUPEDECODE.LOCAL подключаюсь от пользователя FileServer$, проверяю какими правами я обладаю с помощью команды whoami /priv вижу что я рут. Перехожу в папку /Administrator/Desktop и нахожу там файл root.txt, с помощью команды type root.txt читаю флвг. Данный послежний пункт пришлось делать с AtackBox, так как через опенвпн категорически не хотела машина подключаться поэтому скринов нет, но все описано подробно
+
+<img width="1341" height="614" alt="1" src="https://github.com/user-attachments/assets/26f456a2-44c8-460c-8dee-e32d8b8f64e6" />
+ 
 
 
 
