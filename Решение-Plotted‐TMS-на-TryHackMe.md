@@ -87,6 +87,40 @@
 
 <img width="508" height="52" alt="1" src="https://github.com/user-attachments/assets/9eb3cedc-4b59-41a4-872d-b7394f391103" />
 
+23. Гуляя по директориям и смотря содержимое подозрительных файтов наткнулся на файл backup.sh
+
+<img width="657" height="129" alt="1" src="https://github.com/user-attachments/assets/8cd7c0de-2fd2-4a68-a74c-440470d6b247" />
+
+24. Данный файл запускается от имени пользователя plot_admin, поэтому я решил попробовать добавить в него реверс шелл. Я удалил этот файл и создал новый файл с таким же именем но в файл записал реверс шелл
+
+<img width="731" height="147" alt="1" src="https://github.com/user-attachments/assets/735c4b73-c0b1-41ce-bba3-9e0b84ce5525" />
+
+25. После этого запустил слушатель у себя на порту 9000 и командой date запустил реверс шелл
+
+<img width="554" height="114" alt="1" src="https://github.com/user-attachments/assets/4ce357bd-e3f4-4321-a301-a3843d3fde9a" />
+
+26. Получил шелл проверил кто я
+
+<img width="726" height="232" alt="1" src="https://github.com/user-attachments/assets/462a0f24-504c-4da7-9303-b0720979e1c6" />
+
+27. Прочитал флаг пользователя
+
+<img width="699" height="222" alt="1" src="https://github.com/user-attachments/assets/533b9e5b-315a-4f07-a1b8-90b455294cbd" />
+
+28. Надо повышаться до root, чтобы найти последний флаг
+
+<img width="691" height="636" alt="1" src="https://github.com/user-attachments/assets/697648e0-a711-4054-ac8c-33216f01e0b0" />
+
+29. Нашел в просторах интернета как прочитать содержимое файла используя doas 
+
+<img width="541" height="87" alt="1" src="https://github.com/user-attachments/assets/eb7c6583-a028-436b-9caa-32163b5805c4" />
+
+30. Флаг найден комната пройдена
+
+<img width="1141" height="591" alt="1" src="https://github.com/user-attachments/assets/e7fc9b39-75f6-4606-8393-a41342d78ab4" />
+
+
+
 
 
 
